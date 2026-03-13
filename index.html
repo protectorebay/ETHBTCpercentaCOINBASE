@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Crypto Ticker</title>
+
+<style>
+html, body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    overflow: hidden;
+}
+
+/* wrapper kvôli zoomu */
+.zoom-wrapper {
+    transform: scale(2);
+    transform-origin: top left;
+    width: 50%;
+}
+
+.tradingview-widget-container {
+    width: 100%;
+}
+</style>
+</head>
+
+<body>
+
+<div class="zoom-wrapper">
+
+<!-- TradingView Widget BEGIN -->
+<div class="tradingview-widget-container">
+  <div class="tradingview-widget-container__widget"></div>
+
+  <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-tickers.js" async>
+  {
+    "symbols": [
+      {
+        "proName": "COINBASE:BTCUSD",
+        "title": "."
+      },
+      {
+        "proName": "COINBASE:ETHUSD",
+        "title": "."
+      }
+    ],
+    "colorTheme": "dark",
+    "locale": "en",
+    "largeChartUrl": "",
+    "isTransparent": true,
+    "showSymbolLogo": false
+  }
+  </script>
+</div>
+<!-- TradingView Widget END -->
+
+</div>
+
+</body>
+</html>
