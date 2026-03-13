@@ -8,20 +8,17 @@
 html, body {
     margin: 0;
     padding: 0;
-    background: #000000; /* čierne HTML pozadie */
+    background: #000;
     overflow: hidden;
 }
 
-/* wrapper pre zoom */
+/* zväčšenie widgetu */
 .zoom-wrapper {
-    transform: scale(2);
-    transform-origin: top left;
-    width: 50%;
+    zoom: 2;
 }
 
-/* TradingView container */
 .tradingview-widget-container {
-    background: transparent;
+    width: 100%;
 }
 </style>
 </head>
@@ -30,7 +27,6 @@ html, body {
 
 <div class="zoom-wrapper">
 
-<!-- TradingView Widget BEGIN -->
 <div class="tradingview-widget-container">
   <div class="tradingview-widget-container__widget"></div>
 
@@ -54,7 +50,6 @@ html, body {
   }
   </script>
 </div>
-<!-- TradingView Widget END -->
 
 </div>
 
